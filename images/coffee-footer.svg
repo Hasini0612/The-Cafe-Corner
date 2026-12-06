@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Coffee beans and cup</title>
+  <desc id="desc">Original dark coffee illustration for the website footer.</desc>
+  <defs>
+    <linearGradient id="dark" x2="0" y2="1">
+      <stop stop-color="#302016"/>
+      <stop offset="1" stop-color="#110c08"/>
+    </linearGradient>
+    <radialGradient id="warm">
+      <stop stop-color="#9a6332" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#9a6332" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#dark)"/>
+  <circle cx="1150" cy="380" r="430" fill="url(#warm)"/>
+  <path d="M0 715h1600v185H0z" fill="#1d120b"/>
+  <ellipse cx="1010" cy="730" rx="390" ry="58" fill="#080605" opacity=".65"/>
+  <path d="M795 425h420l-42 275H837z" fill="#e2c79d"/>
+  <path d="M1212 470h91c86 0 72 170-9 170h-58" fill="none" stroke="#ead7b7" stroke-width="39"/>
+  <ellipse cx="1005" cy="428" rx="210" ry="52" fill="#f4e6cd"/>
+  <ellipse cx="1005" cy="431" rx="170" ry="34" fill="#542e18"/>
+  <path d="M964 430c25-23 76-22 99 0-23 23-73 24-99 0z" fill="#ecd5ac"/>
+  <g fill="#402519">
+    <ellipse cx="340" cy="680" rx="61" ry="31" transform="rotate(-24 340 680)"/>
+    <ellipse cx="508" cy="748" rx="55" ry="28" transform="rotate(21 508 748)"/>
+    <ellipse cx="650" cy="680" rx="53" ry="27" transform="rotate(-12 650 680)"/>
+  </g>
+  <g fill="none" stroke="#a36d3e" stroke-width="6">
+    <path d="M287 691q52-38 106-39"/>
+    <path d="M458 739q52 23 100 8"/>
+    <path d="M600 689q49-20 99-15"/>
+  </g>
+</svg>

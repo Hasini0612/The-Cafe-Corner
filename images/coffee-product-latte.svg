@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Latte illustration</title>
+  <desc id="desc">Original illustration of a latte with simple leaf-shaped latte art.</desc>
+  <defs>
+    <linearGradient id="back" x2="0" y2="1">
+      <stop stop-color="#b4814d"/>
+      <stop offset="1" stop-color="#51351f"/>
+    </linearGradient>
+    <linearGradient id="cup" x2="0" y2="1">
+      <stop stop-color="#fff4de"/>
+      <stop offset="1" stop-color="#d0ad7a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#back)"/>
+  <path d="M0 465h800v135H0z" fill="#52331f"/>
+  <ellipse cx="400" cy="454" rx="275" ry="46" fill="#24170f" opacity=".5"/>
+  <path d="M220 258h360l-32 185H252z" fill="url(#cup)"/>
+  <path d="M580 292h59c75 0 59 115-8 115h-48" fill="none" stroke="#f1dfbd" stroke-width="27"/>
+  <ellipse cx="400" cy="261" rx="180" ry="46" fill="#f9edda"/>
+  <ellipse cx="400" cy="265" rx="146" ry="31" fill="#985a32"/>
+  <path d="M398 239c-66 37-73 71 0 93 73-24 65-56 0-93z" fill="#f8e6c6"/>
+  <path d="M398 249v69m-38-44 38 14 38-14m-61 31 23-10 23 10" fill="none" stroke="#d5aa72" stroke-width="7" stroke-linecap="round"/>
+</svg>

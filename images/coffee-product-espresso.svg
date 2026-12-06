@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Espresso illustration</title>
+  <desc id="desc">Original illustration of a small espresso cup and coffee beans.</desc>
+  <defs>
+    <linearGradient id="back" x2="0" y2="1">
+      <stop stop-color="#6c452b"/>
+      <stop offset="1" stop-color="#27180f"/>
+    </linearGradient>
+    <linearGradient id="porcelain" x2="0" y2="1">
+      <stop stop-color="#fff2d6"/>
+      <stop offset="1" stop-color="#c49a62"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#back)"/>
+  <ellipse cx="410" cy="455" rx="260" ry="40" fill="#1e130d" opacity=".6"/>
+  <ellipse cx="402" cy="405" rx="230" ry="54" fill="#efe0c2"/>
+  <path d="M250 255h305l-30 151H280z" fill="url(#porcelain)"/>
+  <path d="M552 285h54c78 0 63 100-10 100h-40" fill="none" stroke="#f5e5c7" stroke-width="25"/>
+  <ellipse cx="402" cy="258" rx="152" ry="37" fill="#fff5e3"/>
+  <ellipse cx="402" cy="261" rx="122" ry="24" fill="#5a3018"/>
+  <path d="M370 260c18-16 51-16 67 0-16 18-49 18-67 0z" fill="#e8c994"/>
+  <g fill="#382015">
+    <ellipse cx="143" cy="450" rx="37" ry="20" transform="rotate(-28 143 450)"/>
+    <path d="M111 461q31-23 64-23" fill="none" stroke="#b37b44" stroke-width="5"/>
+    <ellipse cx="673" cy="470" rx="37" ry="20" transform="rotate(24 673 470)"/>
+    <path d="M640 461q33 23 67 20" fill="none" stroke="#b37b44" stroke-width="5"/>
+  </g>
+</svg>

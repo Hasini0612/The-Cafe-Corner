@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Coffee to go</title>
+  <desc id="desc">Original illustration of a takeaway coffee cup against a café-inspired background.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#774c2e"/>
+      <stop offset="1" stop-color="#21170f"/>
+    </linearGradient>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#fff4dd"/>
+      <stop offset="1" stop-color="#d9b786"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="310" cy="205" r="125" fill="#e1ae67" opacity=".16"/>
+  <circle cx="1290" cy="245" r="190" fill="#edbf7d" opacity=".13"/>
+  <path d="M0 690h1600v210H0z" fill="#392419"/>
+  <path d="M575 275h450l-57 410H632z" fill="url(#paper)"/>
+  <path d="M535 252h530v62H535z" fill="#302018"/>
+  <path d="M595 215h410v48H595z" fill="#17120f"/>
+  <path d="M650 392h300l-26 128H676z" fill="#8a512d" opacity=".85"/>
+  <path d="M716 433h170" stroke="#f3dfbd" stroke-width="17" stroke-linecap="round"/>
+  <path d="M716 475h130" stroke="#f3dfbd" stroke-width="17" stroke-linecap="round" opacity=".8"/>
+  <path d="M720 202c-38-48 38-68 0-112m100 112c-38-48 38-68 0-112m100 112c-38-48 38-68 0-112" fill="none" stroke="#f4e6d1" stroke-width="13" stroke-linecap="round" opacity=".65"/>
+  <ellipse cx="800" cy="700" rx="315" ry="35" fill="#160f0b" opacity=".6"/>
+</svg>

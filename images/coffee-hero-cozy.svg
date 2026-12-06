@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Cozy café</title>
+  <desc id="desc">Original warm-toned illustration of a café window and coffee cup.</desc>
+  <defs>
+    <linearGradient id="room" x2="0" y2="1">
+      <stop stop-color="#30251d"/>
+      <stop offset=".72" stop-color="#573a24"/>
+      <stop offset="1" stop-color="#24170f"/>
+    </linearGradient>
+    <linearGradient id="window" x2="1" y2="1">
+      <stop stop-color="#b6814d"/>
+      <stop offset="1" stop-color="#402b1d"/>
+    </linearGradient>
+    <linearGradient id="mug" x2="0" y2="1">
+      <stop stop-color="#eee0c4"/>
+      <stop offset="1" stop-color="#b68e5b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#room)"/>
+  <rect x="140" y="95" width="600" height="490" rx="20" fill="url(#window)" stroke="#d1a26b" stroke-width="24"/>
+  <path d="M440 100v480M150 340h580" stroke="#3b291c" stroke-width="28" opacity=".8"/>
+  <circle cx="300" cy="225" r="75" fill="#f0c77e" opacity=".45"/>
+  <circle cx="605" cy="470" r="105" fill="#edb96e" opacity=".25"/>
+  <path d="M0 640h1600v260H0z" fill="#7a4d2c"/>
+  <path d="M0 664h1600v15H0z" fill="#b17a43"/>
+  <ellipse cx="1120" cy="702" rx="290" ry="46" fill="#291a11" opacity=".7"/>
+  <path d="M960 420h320l-30 236h-260z" fill="url(#mug)"/>
+  <path d="M1274 464h75c70 0 64 132-7 132h-54" fill="none" stroke="#e7d3b1" stroke-width="34"/>
+  <ellipse cx="1120" cy="421" rx="160" ry="38" fill="#f5e8d0"/>
+  <ellipse cx="1120" cy="424" rx="126" ry="25" fill="#4a2a19"/>
+  <path d="M1080 424c17-17 63-17 80 0-17 19-62 19-80 0z" fill="#f1d8a8"/>
+  <path d="M1120 403c-24 19-22 35 0 44 22-10 24-25 0-44z" fill="#f1d8a8"/>
+</svg>

@@ -1,0 +1,64 @@
+# Local configuration and secrets
+/config.php
+/config.local.php
+/config.*.local.php
+/.env
+/.env.*
+!/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*
+*secret*
+
+# Database dumps, backups, exports, and personal data
+*.sql
+!/database/schema.sql
+*.sql.gz
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+*.backup
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.jsonl
+/database/backups/
+/database/dumps/
+/backups/
+/data/
+/exports/
+/private/
+/uploads/
+/storage/
+*customer-data*
+*customer-export*
+*account-export*
+*order-export*
+*personal-data*
+
+# Logs and temporary files
+*.log
+/logs/
+/tmp/
+/cache/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Only the safe, project-created SVG illustrations are included.
+/images/*
+!/images/coffee-hero-morning.svg
+!/images/coffee-hero-cozy.svg
+!/images/coffee-hero-takeaway.svg
+!/images/coffee-product-espresso.svg
+!/images/coffee-product-latte.svg
+!/images/coffee-product-iced.svg
+!/images/coffee-footer.svg

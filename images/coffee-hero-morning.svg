@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Morning coffee</title>
+  <desc id="desc">Original illustration of a steaming cup on a warm café counter.</desc>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#51351f"/>
+      <stop offset="1" stop-color="#21170f"/>
+    </linearGradient>
+    <linearGradient id="cup" x2="0" y2="1">
+      <stop stop-color="#fff5df"/>
+      <stop offset="1" stop-color="#c59b66"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#e8b866" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#e8b866" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#wall)"/>
+  <circle cx="1250" cy="210" r="320" fill="url(#glow)"/>
+  <circle cx="230" cy="175" r="150" fill="url(#glow)" opacity=".55"/>
+  <path d="M0 620h1600v280H0z" fill="#6a4326"/>
+  <path d="M0 650h1600v12H0z" fill="#a16b3a" opacity=".8"/>
+  <ellipse cx="800" cy="693" rx="340" ry="52" fill="#24170f" opacity=".55"/>
+  <path d="M610 390h380l-38 250H648z" fill="url(#cup)"/>
+  <path d="M990 430h90c95 0 84 150-10 150h-47" fill="none" stroke="#e8d2ae" stroke-width="38"/>
+  <ellipse cx="800" cy="396" rx="190" ry="48" fill="#f3e4c9"/>
+  <ellipse cx="800" cy="400" rx="155" ry="31" fill="#5c351d"/>
+  <path d="M745 401c25-26 80-25 104 0-23 26-78 27-104 0z" fill="#f2d5a1"/>
+  <path d="M800 377c-34 25-32 44 0 58 31-15 33-34 0-58z" fill="#f2d5a1"/>
+  <path d="M730 320c-50-47 42-71-2-118m97 118c-42-49 43-70 2-121m92 121c-44-44 37-68 0-108" fill="none" stroke="#f4e3c9" stroke-linecap="round" stroke-width="14" opacity=".7"/>
+</svg>
