@@ -1,6 +1,10 @@
 # The Cafe Corner
 
-A coffee-themed PHP and MySQL demo website with a menu, café information, responsive navigation, and a validated order form.
+## Project overview
+
+The Cafe Corner is a coffee-themed website demonstration built with PHP and MySQL. It presents café information and a coffee menu, with a responsive interface and an order form backed by a database. The release also includes a basic login page and locally maintained database configuration templates.
+
+> **Portfolio demonstration only — not production-ready.** This project is provided to demonstrate a small web application. Do not use it to process real customer data or deploy it as a production service. Review the security and privacy limitations below before running it.
 
 ## Features
 
@@ -11,6 +15,15 @@ A coffee-themed PHP and MySQL demo website with a menu, café information, respo
 - Login checks password hashes using `password_verify()`
 - Local database configuration is separate from application code
 
+## Technologies used
+
+- PHP
+- MySQL
+- HTML5
+- CSS3
+- JavaScript
+- Apache
+
 ## Requirements
 
 - PHP 8.0+ with the `mysqli` extension
@@ -20,21 +33,23 @@ A coffee-themed PHP and MySQL demo website with a menu, café information, respo
 ## Local setup
 
 1. Copy this release folder into your web server's document root.
-2. Create the database and import the table definitions for a new installation:
+
+2. Create the database and import the table definitions for a new installation.
+   Run this SQL in your MySQL client:
 
    ```sql
    CREATE DATABASE coffeorder_db CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
    ```
 
-   Then import the schema from the release folder:
+   From a terminal opened in the release folder, import the schema:
 
-   ```sh
+   ```bash
    mysql -u root -p coffeorder_db < database/schema.sql
    ```
 
    These schema statements create tables only. For an existing database, back it up and review the definitions first; `IF NOT EXISTS` will not alter existing tables.
 
-3. Create a dedicated application database account. Replace the example password with a strong local secret:
+3. Create a dedicated application database account. Replace the example password with a strong local secret, then run this SQL in your MySQL client:
 
    ```sql
    CREATE USER 'cafe_app'@'localhost' IDENTIFIED BY 'replace-with-a-strong-local-password';
@@ -42,7 +57,7 @@ A coffee-themed PHP and MySQL demo website with a menu, café information, respo
    GRANT SELECT, INSERT ON coffeorder_db.order_form TO 'cafe_app'@'localhost';
    ```
 
-4. Create your private local configuration files in the release root:
+4. From PowerShell opened in the release folder, create your private local configuration files:
 
    ```powershell
    Copy-Item config.example.php config.php
