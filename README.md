@@ -1,87 +1,235 @@
-# The Cafe Corner
+# ☕ The Cafe Corner
 
-## Project overview
+A responsive coffee-themed web application built with PHP, MySQL, HTML, CSS, and JavaScript.
 
-The Cafe Corner is a coffee-themed website demonstration built with PHP and MySQL. It presents café information and a coffee menu, with a responsive interface and an order form backed by a database. The release also includes a basic login page and locally maintained database configuration templates.
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-> **Portfolio demonstration only — not production-ready.** This project is provided to demonstrate a small web application. Do not use it to process real customer data or deploy it as a production service. Review the security and privacy limitations below before running it.
+## 🌐 Live Demo
 
-## Features
+**[Visit The Cafe Corner](https://thecafecorner.site.je/)**
 
-- Home, About, coffee menu, and order pages
-- Responsive layout and navigation
-- Validated orders submitted with prepared MySQL statements
-- One-time order-form token and post/redirect/get submission flow
-- Login checks password hashes using `password_verify()`
-- Local database configuration is separate from application code
+The application is hosted on InfinityFree with PHP and MySQL database integration.
 
-## Technologies used
+> **Portfolio demonstration only — not production-ready.**
+> Please use fictional information when testing the order form.
+> Do not submit real customer or sensitive personal information.
 
-- PHP
-- MySQL
-- HTML5
-- CSS3
-- JavaScript
-- Apache
+## 📖 Project Overview
 
-## Requirements
+The Cafe Corner is a coffee-themed website demonstration that presents café information, a coffee menu, and an online order form.
 
-- PHP 8.0+ with the `mysqli` extension
+The project combines a responsive frontend with PHP backend functionality and MySQL database integration. It also includes a basic login page and database configuration templates.
+
+This project demonstrates practical skills in full-stack web development, database management, responsive design, and web application deployment.
+
+## ✨ Features
+
+- Responsive website design
+- Home and About Us pages
+- Coffee menu and offers
+- Online order form
+- MySQL database integration
+- Server-side form validation
+- Prepared MySQL statements
+- One-time order-form token
+- Post/Redirect/Get submission flow
+- Password hash verification using `password_verify()`
+- Separate local database configuration
+- Live web hosting
+- Mobile-friendly navigation
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| JavaScript | Frontend interactions |
+| PHP | Backend development |
+| MySQL | Database management |
+| Apache | Web server |
+| XAMPP | Local development environment |
+| InfinityFree | Live website hosting |
+| Git & GitHub | Version control |
+
+## 📋 Requirements
+
+- PHP 8.0 or later with the `mysqli` extension
 - MySQL 5.7+ or compatible MariaDB
 - Apache 2.4+ or another PHP-capable web server
+- XAMPP or a similar local development environment
 
-## Local setup
+## ⚙️ Local Setup
 
-1. Copy this release folder into your web server's document root.
+### 1. Clone the repository
 
-2. Create the database and import the table definitions for a new installation.
-   Run this SQL in your MySQL client:
+```bash
+git clone https://github.com/Hasini0612/The-Cafe-Corner.git
+```
 
-   ```sql
-   CREATE DATABASE coffeorder_db CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
-   ```
+Copy the project folder into your web server's document root.
 
-   From a terminal opened in the release folder, import the schema:
+For XAMPP, use:
 
-   ```bash
-   mysql -u root -p coffeorder_db < database/schema.sql
-   ```
+```text
+C:\xampp\htdocs\The-Cafe-Corner
+```
 
-   These schema statements create tables only. For an existing database, back it up and review the definitions first; `IF NOT EXISTS` will not alter existing tables.
+### 2. Start the local server
 
-3. Create a dedicated application database account. Replace the example password with a strong local secret, then run this SQL in your MySQL client:
+Open the XAMPP Control Panel and start:
 
-   ```sql
-   CREATE USER 'cafe_app'@'localhost' IDENTIFIED BY 'replace-with-a-strong-local-password';
-   GRANT SELECT ON coffeorder_db.account TO 'cafe_app'@'localhost';
-   GRANT SELECT, INSERT ON coffeorder_db.order_form TO 'cafe_app'@'localhost';
-   ```
+- Apache
+- MySQL
 
-4. From PowerShell opened in the release folder, create your private local configuration files:
+### 3. Create the database
 
-   ```powershell
-   Copy-Item config.example.php config.php
-   Copy-Item config.local.example.php config.local.php
-   ```
+Open phpMyAdmin or your MySQL client and create the database:
 
-   `config.php` contains the credential-free database connector. Edit `config.local.php` with the database host, username, password, and database name. Both local files are excluded by `.gitignore`; never publish them.
+```sql
+CREATE DATABASE coffeorder_db
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_general_ci;
+```
 
-5. Open the site through your web server, for example `http://localhost/The-Cafe-Corner-release/index.php`.
+Import the following file:
 
-The included `.htaccess` denies direct HTTP requests to local config files on Apache 2.4. Set equivalent access rules if using another web server.
+```text
+database/schema.sql
+```
 
-## Database and login notes
+Alternatively, use the MySQL command line:
 
-`database/schema.sql` contains table structures only; it has no customer orders, account rows, or default credentials. The account password column supports hashes produced by PHP's `password_hash()`.
+```bash
+mysql -u root -p coffeorder_db < database/schema.sql
+```
 
-No default login is included. To enable login, create an account through a trusted private process and store a `password_hash()` result, never a raw password. Existing installations with plaintext passwords or a shorter password column require a private migration and password reset. This project does not modify existing database records.
+The schema creates table structures only. It does not contain customer records or default login credentials.
 
-## Images and licensing
+For an existing database, create a backup before making changes.
 
-This release includes only the project-created SVG illustrations in `images/`. Original raster photos are not copied because their licenses and any model permissions are unverified. The release pages use the included SVGs so their image references resolve without distributing those photos.
+### 4. Create a dedicated database user
 
-## Privacy and deployment
+Replace the example password with a strong local password.
 
-The order form collects contact and address details. Use test information for portfolio demonstrations; production use requires an appropriate privacy notice, retention policy, access controls, HTTPS, and secure hosting. The pages load some dependencies from external CDNs, which may receive visitor connection metadata.
+```sql
+CREATE USER 'cafe_app'@'localhost'
+IDENTIFIED BY 'replace-with-a-strong-local-password';
 
-The login feature has no password-reset or login-throttling workflow and is not a production-ready authentication system.
+GRANT SELECT ON coffeorder_db.account
+TO 'cafe_app'@'localhost';
+
+GRANT SELECT, INSERT ON coffeorder_db.order_form
+TO 'cafe_app'@'localhost';
+```
+
+### 5. Configure the database connection
+
+Use the provided configuration templates to create the required local configuration files.
+
+If `config.php` is not already included, create it from `config.example.php`.
+
+Create `config.local.php` using the local configuration template, if available, and enter your own database connection details.
+
+Never publish actual database passwords or private configuration files.
+
+### 6. Run the application
+
+Open the following URL in your browser:
+
+```text
+http://localhost/The-Cafe-Corner/
+```
+
+## 🗄️ Database Structure
+
+The application uses two main database tables:
+
+| Table | Purpose |
+|---|---|
+| `account` | Stores account information and password hashes |
+| `order_form` | Stores submitted order information |
+
+The database schema does not include actual customer records, account records, or default credentials.
+
+## 🔐 Security and Login
+
+The project includes basic security measures:
+
+- Prepared SQL statements
+- Server-side input validation
+- Password hash verification
+- One-time order-form tokens
+- Separate private database configuration
+- Apache access restrictions for local configuration files
+
+No default login account is provided.
+
+To enable login, create an account through a trusted private process and store a password hash generated using PHP's `password_hash()` function.
+
+The login system does not include password recovery or login throttling and is not suitable for production authentication.
+
+## 🎨 Images and Licensing
+
+The public source-code release includes project-created SVG illustrations.
+
+Original raster photographs are excluded because their licenses and permissions have not been verified.
+
+The hosted demonstration may differ visually from the source-code release.
+
+## 🛡️ Privacy and Deployment
+
+This project is intended for academic and portfolio demonstration purposes.
+
+The order form collects contact and address information. Visitors should use fictional information when testing the application.
+
+Production use would require additional security controls, privacy policies, data retention procedures, and authentication improvements.
+
+Some external dependencies are loaded through CDNs, which may receive visitor connection metadata.
+
+## 🚀 Deployment
+
+The live demonstration is hosted using:
+
+- InfinityFree web hosting
+- PHP backend
+- MySQL database
+- HTTPS
+
+Live website:
+
+https://thecafecorner.site.je/
+
+## 📚 Learning Outcomes
+
+Through this project, I developed practical experience in:
+
+- Full-stack web development
+- PHP and MySQL integration
+- Database design and management
+- Responsive web design
+- Form validation
+- Basic web application security
+- Web hosting and deployment
+- Debugging and troubleshooting
+- Git and GitHub version control
+
+## 👩‍💻 Developer
+
+**G.B. Hasini Kushalya Botheju**
+
+Applied Information Technology Undergraduate
+
+- [GitHub](https://github.com/Hasini0612)
+- [LinkedIn](https://www.linkedin.com/in/hasini-kushalya/)
+- [Portfolio](https://hasini0612.github.io/)
+
+---
+
+⭐ Thank you for visiting The Cafe Corner project!
+
+Developed as an academic and personal portfolio project.
